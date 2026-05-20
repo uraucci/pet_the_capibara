@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pet the Capibara</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game">
+    <h1>Pet the Capibara!!!</h1>
+    <p class="instructions">Pet the capibara and wait for it! </p>
+
+    <button id="capibaraButton" class="capibara-button" aria-label="Pet the capibara">
+      <img src="capibara.jpg" alt="A cute capibara" id="capibaraImage" />
+    </button>
+
+    <div class="counter">
+      Pets: <span id="petCount">0</span>/<span id="targetCount">10</span>
+    </div>
+
+    <button id="resetButton" class="small-button">Reset progress</button>
+  </main>
+
+  <section id="modal" class="modal hidden" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button id="closeModal" class="close-button" aria-label="Close popup">&times;</button>
+      <h2 id="modalTitle">Surprise!</h2>
+
+      <img id="rewardImage" class="reward-image hidden" src="" alt="Surprise picture" />
+
+      <div id="songBox" class="song-box hidden">
+        <p>PS: We’ll still include you in the acknowledgements, because you bring us luck!</p>
+        <audio id="rewardAudio" controls>
+          <source id="audioSource" src="" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

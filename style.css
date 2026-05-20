@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #f4ead5, #cde7d8);
+    color: #2d2a26;
+    display: grid;
+    place-items: center;
+  }
+  
+  .game {
+    width: min(95vw, 850px);
+    text-align: center;
+    background: rgba(255, 255, 255, 0.72);
+    border: 3px solid rgba(85, 112, 74, 0.25);
+    border-radius: 28px;
+    padding: 34px 24px;
+    box-shadow: 0 18px 45px rgba(45, 42, 38, 0.16);
+  }
+  
+  h1 {
+    margin: 0 0 10px;
+    font-size: clamp(2rem, 7vw, 4rem);
+  }
+  
+  .instructions {
+    margin: 0 0 22px;
+    font-size: 1.1rem;
+  }
+  
+  .capibara-button {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 32px;
+    transition: transform 0.12s ease;
+  }
+  
+  .capibara-button:active {
+    transform: scale(0.95) rotate(-2deg);
+  }
+  
+  .capibara-button img {
+    display: block;
+    width: min(78vw, 430px);
+    height: auto;
+    border-radius: 32px;
+    user-select: none;
+    -webkit-user-drag: none;
+    box-shadow: 0 12px 30px rgba(45, 42, 38, 0.22);
+  }
+  
+  .capibara-button.pet-bounce {
+    animation: petBounce 0.22s ease;
+  }
+  
+  @keyframes petBounce {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05) rotate(2deg); }
+    100% { transform: scale(1); }
+  }
+  
+  .counter {
+    margin-top: 20px;
+    font-weight: 700;
+    font-size: 1.35rem;
+  }
+  
+  .small-button {
+    margin-top: 18px;
+    border: 0;
+    border-radius: 999px;
+    padding: 10px 16px;
+    background: #5f7f52;
+    color: white;
+    cursor: pointer;
+    font-weight: 700;
+  }
+  
+  .small-button:hover {
+    filter: brightness(1.08);
+  }
+  
+  .modal {
+    position: fixed;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 10;
+  }
+  
+  .hidden {
+    display: none !important;
+  }
+  
+  .modal-card {
+    position: relative;
+    width: min(92vw, 560px);
+    max-height: 90vh;
+    overflow: auto;
+    text-align: center;
+    background: #fffaf0;
+    border-radius: 28px;
+    padding: 26px;
+    box-shadow: 0 20px 80px rgba(0, 0, 0, 0.35);
+  }
+  
+  .close-button {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    border: 0;
+    background: transparent;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  
+  .reward-image {
+    width: 100%;
+    max-height: 65vh;
+    object-fit: contain;
+    border-radius: 20px;
+  }
+  
+  .song-box {
+    padding: 20px;
+  }
+  
+  audio {
+    width: 100%;
+  }
